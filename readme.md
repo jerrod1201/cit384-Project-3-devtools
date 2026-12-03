@@ -1,4 +1,5 @@
 # CIT-384 Project 3: Chrome DevTools
+Live Site: https://jerrod1201.github.io/cit384-Project-3-devtools/
 
 This Project 2 copy is Maximus's Giga Pet. Its DevTools examples use the JavaScript arrays, objects, variables, and functions already used by the project.
 
