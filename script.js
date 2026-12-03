@@ -43,30 +43,31 @@ function clickedTreatButton() {
   // Requirement: a treat increases both happiness and weight.
   pet_info.happiness += 8;
   pet_info.weight += 1;
-  finishAction(pet_comments.treat);
+  finishAction(pet_comments.treat, 'Treat');
 }
 
 function clickedPlayButton() {
   // Requirement: playing increases happiness and reduces weight.
   pet_info.happiness += 6;
   pet_info.weight -= 1;
-  finishAction(pet_comments.play);
+  finishAction(pet_comments.play, 'Play');
 }
 
 function clickedExerciseButton() {
   // Requirement: exercise reduces both happiness and weight.
   pet_info.happiness -= 5;
   pet_info.weight -= 2;
-  finishAction(pet_comments.exercise);
+  finishAction(pet_comments.exercise, 'Exercise');
 }
 
 function clickedCuddleButton() {
   // Requirement: the added Cuddle action gives happiness without changing weight.
   pet_info.happiness += 10;
-  finishAction(pet_comments.cuddle);
+  finishAction(pet_comments.cuddle, 'Cuddle');
 }
 
-function finishAction(comments) {
+function finishAction(comments, action) {
+  console.log('[User action] ' + action + ' clicked.');
   checkAndUpdatePetInfoInHtml();
   showPetComment(comments);
 }
